@@ -107,7 +107,7 @@ module Falcom
     plugin :Integer_matcher_max
     plugin :typecast_params_sized_integers, :sizes=>[64], :default_size=>64
     alias tp typecast_params
-    plugin :disallow_file_uploads
+    plugin :disallow_multipart_parsing
     plugin :request_aref, :raise
 
     logger = case ENV['RACK_ENV']

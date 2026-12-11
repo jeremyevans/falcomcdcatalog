@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem 'roda', '>= 3.62'
+gem 'roda', '>= 3.111'
 gem 'erubi', '>= 1.11.0'
 gem 'tilt', '>= 2.2.0'
 gem 'sassc', '>= 2'
