@@ -13,7 +13,7 @@ require_relative 'falcomcdcatalog'
 Tilt.finalize!
 
 Falcom::App.not_found{raise "path not found: #{request.path_info}"}
-Falcom::App.error{|e| raise e}
+Falcom::App.plugin(:error_handler){|e| raise e}
 
 Capybara.app = Falcom::App.freeze.app
 Capybara.exact = true
