@@ -108,7 +108,6 @@ module Falcom
     plugin :typecast_params_sized_integers, :sizes=>[64], :default_size=>64
     alias tp typecast_params
     plugin :disallow_multipart_parsing
-    plugin :request_aref, :raise
 
     logger = case ENV['RACK_ENV']
     when 'test'
